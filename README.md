@@ -24,9 +24,6 @@ Level 1:                 Ridge regression  ->  price
 - A simple average does just as well, because the base models' errors are 93–97% correlated
 - **Main price drivers:** engine power, vehicle age and car model
 
-![Model comparison](images/model_comparison.png)
-![Depreciation curves](images/depreciation_curves.png)
-![Feature importance](images/feature_importance.png)
 
 ## Workflow
 
